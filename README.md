@@ -36,9 +36,3 @@ python3 collect_icloud_jpgs.py --root ~/Downloads --output-base ~/Pictures --mov
 - If two files have the same name, the script will append `_1`, `_2`, etc.
 - ZIP extraction is skipped if the target folder already exists.
 - If no “iCloud Photos” folders are found, an empty output folder is still created.
-
-## Requirements
-- Python 3.8+
-
-## License
-MIT
